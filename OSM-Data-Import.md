@@ -1,4 +1,4 @@
-![](https://drive.google.com/open?id=1WTedHWRjPVweON8IQf7jIK8tWYULjvPt)
+![](https://raw.githubusercontent.com/lokalkauf/lokalkauf-functions/wiki/Folie1.png)
 
 
-![](https://drive.google.com/open?id=1xjmSZzkZEG87CyJE2B0XsteHLhyAA0uK)
+![](https://github.com/lokalkauf/lokalkauf-functions/blob/wiki/Folie2.png?raw=true)
