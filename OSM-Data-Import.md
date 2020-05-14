@@ -28,6 +28,9 @@ The OSM data in [GeoJSON (RFC 7946)](https://tools.ietf.org/html/rfc7946) should
 
 ![](https://github.com/lokalkauf/lokalkauf-functions/blob/wiki/Folie2.png?raw=true)
 
+
+
+
 # registration process
 
 The registration is to be extended, with the aim of simplifying matters for the trader. For this purpose, a job or process is to be implemented that sends the trader an invitation by e-mail. The e-mail contains a personalized link that takes the trader to a simplified registration view. There, the trader can see all his master data that has already been imported into the system using OSM Import. In the best case, the retailer only needs to enter a password and is logged in to the system. 
@@ -40,6 +43,6 @@ The changes to the master data are to be exported back to OSM via lokalwirkt.de 
 
 in a separate job, the missing data can be filled in and imported back into the system. 
 
-# OSM data synchronization 
+## OSM data synchronization 
 
 It is important that the data flow between OSM and lokalkauf.org is bi-directional. This is the only way the Open Data principle works. It means that the data does not simply have to be deleted and new data uploaded, but that intelligent synchronization mechanisms have to be implemented, because the data has to be updated and restored from two different directions. This is a special challenge for which a detailed specification is still to be developed. 
