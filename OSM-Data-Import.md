@@ -6,7 +6,7 @@ OSM Data Import allows importing the data from the OSM data pool via https://lok
 
 ## Interfaces Import/export
 
-The interfaces provided by lokalwirken.de will be used for this purpose. Since the basic principle of OpenData is not only taking but also giving, there will also be a data export, which exports the data back to OSM via the lokalwirken.de interfaces. 
+The interfaces provided by lokalwirkt.de will be used for this purpose. Since the basic principle of OpenData is not only taking but also giving, there will also be a data export, which exports the data back to OSM via the lokalwirkt.de interfaces. 
 
 
 
