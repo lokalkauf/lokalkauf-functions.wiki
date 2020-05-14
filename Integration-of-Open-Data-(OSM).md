@@ -1,3 +1,19 @@
+# Motivation
+
+lokalkauf.org is a non-profit platform. Through its non-profit status, lokalkauf wants to achieve the maximum social impact. Only if we create sustainable social value, will we have achieved this goal. This is why we would like to take the path of Open Data at this point. In doing so, we would like to strengthen the social aspect of our vision. Namely to be a free, transparent online marketplace for small businesses. Open Data and OSM and lokalwirkt.de help us to come closer to this goal. By using OSM data, for example, we want to simplify the registration process for the retailer. Furthermore, we would like to reach more retailers with our non profit project. But we do not only want to take but also to give! Trader data that is updated on our platform by dealers should of course flow back into the OSM pool with the dealer's consent. This is the basic principle of Open Data, which we would like to actively support at this point.
+
+
+# Cooperation with Lokalwirkt.de
+
+
+https://lokalwirkt.de also a project of #wirvsvirus has developed a fantastic REST API, which we would like to use at this point to implement a bidirectional data flow from OSM and into OSM. Through the partnership with lokalwirkt.de we want to strengthen the idea of a sustainable ecosystem. Every autonomous project contributes its parts to this global ecosystem and thus increases its added value! 
+
+
+<img src="https://lokalwirkt.de/static/img/logo.svg" width="200"/>
+
+
+# OSM Data Import/Export
+
 OSM Data Import allows importing the data from the OSM data pool via https://lokalwirkt.de interfaces to http://lokalkauf.org .  We want to integrate the Open Data strategy into our platform on the one hand and benefit from it on the other. Above all, this enables lokalkauf.org to simplify the registration process for traders, since a large part of their master data is already contained in the OSM data set. In the best case, they only need to assign a password and the rest is already there.
 
 
