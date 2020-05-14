@@ -19,7 +19,7 @@ A further processing step is the qualification of the data. A kind of completene
 
 ## Normalization (transformation)
 
-The OSM data should be transformed or normalized into the lokalkauf.org format before import. This enables uniform central data storage in the system. The system also still allows direct registration of the dealers. Depending on the dealer's permission, the data should also be imported back into OSM.
+The OSM data should be transformed or normalized into the lokalkauf.org format before import. This enables uniform central data storage in the system. The system also still allows direct registration of the dealers. Depending on the dealer's permission, the data should also be exported back into OSM.
 
 
 
