@@ -46,3 +46,7 @@ in a separate job, the missing data can be filled in and imported back into the 
 ## OSM data synchronization 
 
 It is important that the data flow between OSM and lokalkauf.org is bi-directional. This is the only way the Open Data principle works. It means that the data does not simply have to be deleted and new data uploaded, but that intelligent synchronization mechanisms have to be implemented, because the data has to be updated and restored from two different directions. This is a special challenge for which a detailed specification is still to be developed. 
+
+<p>&nbsp;<br/><br/><br/></p>
+<img src="https://www.lokalkauf.org/assets/lokalkauf-pin.svg" width="100"/>
+<p>&nbsp;<br/><br/><br/></p>
