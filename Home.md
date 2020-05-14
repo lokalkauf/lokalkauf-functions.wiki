@@ -1,1 +1,1 @@
-Welcome to the lokalkauf-functions wiki!
+This wiki serves mainly as a kind of developer documentation. It is meant to be a help for those who want to contribute to the project as developers.
