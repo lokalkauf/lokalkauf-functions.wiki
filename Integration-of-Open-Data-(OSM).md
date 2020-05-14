@@ -6,7 +6,9 @@ lokalkauf.org is a non-profit platform. Through its non-profit status, lokalkauf
 # Cooperation with Lokalwirkt.de
 
 
-https://lokalwirkt.de also a project of #wirvsvirus has developed a fantastic REST API, which we would like to use at this point to implement a bidirectional data flow from OSM and into OSM. Through the partnership with lokalwirkt.de we want to strengthen the idea of a sustainable ecosystem. Every autonomous project contributes its parts to this global ecosystem and thus increases its added value! 
+https://lokalwirkt.de also a project of #wirvsvirus has developed a fantastic REST API, which we would like to use at this point to implement a bidirectional data flow from OSM and into OSM. Through the partnership with lokalwirkt.de we want to strengthen the idea of a sustainable ecosystem. Every autonomous project contributes its parts to this global ecosystem and thus increases its added value!  
+
+At this point many thanks to Ernesto from Lokalwirkt.de
 
 
 <img src="https://lokalwirkt.de/static/img/logo.svg" width="200"/>
